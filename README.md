@@ -19,7 +19,7 @@ Tes potes, en direct. Un réseau social pour Mac et Windows, fondé par REKIN, N
 
 ## Installer sur Windows
 
-1. Télécharge `HALO-Installation-Windows.exe` et ouvre-le.
+1. Télécharge **HALO-Windows.zip**, ouvre-le, puis lance le fichier d'installation.
 2. Si Windows affiche un avertissement, clique sur **Informations complémentaires**, puis **Exécuter quand même**.
 
 L'avertissement s'affiche parce que l'application n'est pas signée chez Apple et Microsoft.
